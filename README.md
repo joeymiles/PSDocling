@@ -6,7 +6,7 @@ PowerShell module that wraps Python [Docling](https://docling-project.github.io/
 
 ## Demo
 
-![PSDocling web UI — upload queue and Ready demo documents with export and enrichment options](app/docs/readme/demo.png)
+![PSDocling web UI: upload area, queue overview with two completed conversions, and the Settings and Quit buttons](app/docs/readme/demo.png)
 
 ## Requirements
 
